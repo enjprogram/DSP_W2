@@ -1,0 +1,10 @@
+notebook
+streamlit==1.38.0
+torch==2.3.0
+tensorflow==2.16.1
+scikit-learn==1.5.1
+matplotlib==3.9.1
+optuna==3.6.1
+pandas==2.2.2
+numpy==1.26.4
+tensorboard==2.16.1
